@@ -1,5 +1,7 @@
 # recall-matcher
 
+[![ci](https://github.com/andrew-myers-collab/recall-matcher/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/recall-matcher/actions/workflows/ci.yml)
+
 Donated food can be under a public recall, and a volunteer cannot read every recall notice. `recallmatch` compares a donation list (CSV) with saved copies of public FDA and USDA recall data. It tells the volunteer, in plain words, which items to hold back and which to check by hand.
 
 **This tool compares codes. It does not say that food is safe.**
